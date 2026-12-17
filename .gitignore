@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vendored CMU Graphics (install with `pip install cmu-graphics` instead; ~585 MB)
+cmu_graphics/
+
+# Generated at runtime by Starter.py
+temp_image.png
+
+# Editor / OS
+.DS_Store
+*.code-workspace

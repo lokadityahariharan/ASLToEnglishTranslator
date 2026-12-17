@@ -1,0 +1,9 @@
+cmu-graphics>=1.1,<2
+opencv-python
+# The app uses MediaPipe's legacy `mp.solutions.hands` API, which newer releases dropped.
+mediapipe>=0.10,<0.10.15
+scikit-learn
+pandas
+numpy
+joblib
+pillow
